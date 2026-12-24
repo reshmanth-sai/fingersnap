@@ -85,3 +85,7 @@ Measured on public recordings, not a live microphone, so expect somewhat lower n
 | [`reports/`](reports), [`research_notes/`](research_notes) | The research, including the first benchmark, run with a one-second window |
 
 To see how well it hears you in your own room, run `./snap-test.swift` and start snapping.
+
+## Licence
+
+[MIT](LICENSE)
